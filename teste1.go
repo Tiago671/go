@@ -2,6 +2,7 @@ package main
 
 import (
 	"fmt"
+	"learn/teste1/conceitos"
 )
 func main() {
 	fmt.Println("Hello, World!")
@@ -15,4 +16,5 @@ func main() {
 	fmt.Printf("Age: %d e %T\n", age, age)
 	fmt.Printf("Is Student: %t e %T \n", isStudent, isStudent)
 	fmt.Printf("Salary: %.2f e %T\n", salario, salario)
+	conceitos.Point()
 }
