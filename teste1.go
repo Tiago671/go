@@ -17,4 +17,5 @@ func main() {
 	fmt.Printf("Is Student: %t e %T \n", isStudent, isStudent)
 	fmt.Printf("Salary: %.2f e %T\n", salario, salario)
 	conceitos.Point()
+	conceitos.Structs()
 }
