@@ -18,4 +18,6 @@ func main() {
 	fmt.Printf("Salary: %.2f e %T\n", salario, salario)
 	conceitos.Point()
 	conceitos.Structs()
+	conceitos.Goroutines()
+	conceitos.Arrays()
 }
